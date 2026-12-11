@@ -34,6 +34,7 @@
     .logo span { color: var(--accent); }
     .cart-btn { position: relative; border: none; background: var(--text); color: #fff; padding: 10px 16px; border-radius: 12px; font-weight: 600; }
     .cart-count { position: absolute; top: -6px; right: -6px; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: var(--accent); font-size: 12px; display: grid; place-items: center; }
+    .cart-count[hidden] { display: none; }   /* иначе display: grid выше перебивает hidden */
 
     /* Первый экран */
     .hero { padding-top: 64px; padding-bottom: 48px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
